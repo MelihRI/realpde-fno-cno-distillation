@@ -1,0 +1,4 @@
+torch>=2.2
+numpy
+h5py
+huggingface_hub

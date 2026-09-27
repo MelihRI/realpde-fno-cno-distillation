@@ -1,0 +1,21 @@
+# competition release and official kit (not redistributed)
+train_real/
+train_sim/
+baseline_checkpoints/
+realpde_t1_starting_kit_v9/
+
+# kit files and weights copied into the submission tree
+submission/load_baseline.py
+submission/rpde_baselines/
+submission/_vendor/
+submission/*.pth
+
+# generated data, runs and build outputs
+artifacts/
+runs/
+submission_fno_full_v2_*/
+*.pth
+*.zip
+
+__pycache__/
+*.pyc

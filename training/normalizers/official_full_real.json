@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "source": "Starting Kit v7 submission_example_fno.py; all train_real",
+  "mean_input": [
+    0.154960856,
+    -0.000513992854,
+    0.0
+  ],
+  "std_input": [
+    0.0968056545,
+    0.015960684,
+    1.0
+  ],
+  "mean_target": [
+    0.154962569,
+    -0.000517793698,
+    0.0
+  ],
+  "std_target": [
+    0.0968104079,
+    0.0159636438,
+    1.0
+  ]
+}

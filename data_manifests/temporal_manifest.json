@@ -1,0 +1,1562 @@
+{
+  "minimum_new_to_new_gap_frames": 17,
+  "minimum_old_to_new_gap_frames": 16,
+  "n_samples": 242,
+  "n_trajectories": 81,
+  "original_training_windows": 3341,
+  "protocol": "frozen_bn_last_block_nested_cv_v2_compliant81",
+  "purged_training_windows": 2135,
+  "recipe": {
+    "claim": "conditional public-data temporal validation, not independent validation",
+    "exclusion_reason": "Organizer announcement 2026-08-12: duplicate of 6300_0, not a measurement of 7575; do not train on it.",
+    "guard_frames": 10,
+    "maximum_windows_per_trajectory": 3,
+    "minimum_windows_per_trajectory": 2,
+    "organizer_excluded_source": "7575_0.h5",
+    "prior_caveat": "The inherited sim-real checkpoint, official all-real normalizer, previous experiments, and pilot reused public data. These frames are not claimed absent from inherited training or historical selection.",
+    "selection": "Expand old spans by 10, clip to trajectory; choose midpoint of longest free segment fitting 40, ties earliest segment and floor midpoint; exclude new span expanded 10 and repeat at most three times; sort starts.",
+    "span": "half-open [start,start+40); 20 input then 20 target frames",
+    "training_purge": "Globally discard each original training window intersecting any new validation span expanded by 10; use full input-plus-target spans."
+  },
+  "schema_version": 1,
+  "trajectories": [
+    {
+      "aoa": 0,
+      "file": "10125_0.npy",
+      "n_steps": 607,
+      "old_starts": [
+        0,
+        284,
+        567
+      ],
+      "original_training_windows": 29,
+      "purged_training_windows": 16,
+      "reynolds": 10125,
+      "source": "10125_0.h5",
+      "starts": [
+        71,
+        142,
+        425
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "10125_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 10125,
+      "source": "10125_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "10125_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 10125,
+      "source": "10125_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "10125_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 10125,
+      "source": "10125_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "10125_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 10125,
+      "source": "10125_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "11400_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 11400,
+      "source": "11400_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "11400_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 11400,
+      "source": "11400_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "11400_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 11400,
+      "source": "11400_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "11400_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 11400,
+      "source": "11400_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "11400_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 11400,
+      "source": "11400_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "12675_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 12675,
+      "source": "12675_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "12675_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 12675,
+      "source": "12675_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "12675_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 12675,
+      "source": "12675_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "12675_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 12675,
+      "source": "12675_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "12675_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 12675,
+      "source": "12675_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "13950_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 13950,
+      "source": "13950_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "13950_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 13950,
+      "source": "13950_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "13950_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 13950,
+      "source": "13950_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "13950_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 13950,
+      "source": "13950_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "13950_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 13950,
+      "source": "13950_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "16500_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 16500,
+      "source": "16500_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "16500_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 16500,
+      "source": "16500_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "16500_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 16500,
+      "source": "16500_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "16500_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 16500,
+      "source": "16500_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "16500_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 16500,
+      "source": "16500_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "17775_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 17775,
+      "source": "17775_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "17775_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 17775,
+      "source": "17775_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "17775_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 17775,
+      "source": "17775_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "17775_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 17775,
+      "source": "17775_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "19050_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 19050,
+      "source": "19050_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "19050_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 19050,
+      "source": "19050_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "19050_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 19050,
+      "source": "19050_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "19050_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 19050,
+      "source": "19050_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "19050_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 19050,
+      "source": "19050_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "20325_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 20325,
+      "source": "20325_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "20325_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 20325,
+      "source": "20325_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "20325_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 20325,
+      "source": "20325_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "20325_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 20325,
+      "source": "20325_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "20325_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 20325,
+      "source": "20325_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "21600_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 21600,
+      "source": "21600_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "21600_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 21600,
+      "source": "21600_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "21600_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 21600,
+      "source": "21600_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "21600_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 21600,
+      "source": "21600_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "21600_5.npy",
+      "n_steps": 492,
+      "old_starts": [
+        0,
+        226,
+        452
+      ],
+      "original_training_windows": 23,
+      "purged_training_windows": 10,
+      "reynolds": 21600,
+      "source": "21600_5.h5",
+      "starts": [
+        56,
+        113,
+        339
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "22875_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 22875,
+      "source": "22875_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "22875_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 22875,
+      "source": "22875_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "22875_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 22875,
+      "source": "22875_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "24150_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 24150,
+      "source": "24150_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "24150_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 24150,
+      "source": "24150_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "24150_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 24150,
+      "source": "24150_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "24150_20.npy",
+      "n_steps": 282,
+      "old_starts": [
+        0,
+        121,
+        242
+      ],
+      "original_training_windows": 13,
+      "purged_training_windows": 3,
+      "reynolds": 24150,
+      "source": "24150_20.h5",
+      "starts": [
+        60,
+        181
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "25425_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 25425,
+      "source": "25425_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "25425_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 25425,
+      "source": "25425_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "25425_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 25425,
+      "source": "25425_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "25425_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 25425,
+      "source": "25425_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "26700_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 26700,
+      "source": "26700_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "26700_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 26700,
+      "source": "26700_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "26700_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 26700,
+      "source": "26700_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "3750_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 3750,
+      "source": "3750_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "3750_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 3750,
+      "source": "3750_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "3750_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 3750,
+      "source": "3750_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "3750_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 3750,
+      "source": "3750_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "5025_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 5025,
+      "source": "5025_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "5025_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 5025,
+      "source": "5025_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "5025_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 5025,
+      "source": "5025_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "5025_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 5025,
+      "source": "5025_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "5025_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 5025,
+      "source": "5025_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "6300_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 6300,
+      "source": "6300_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "6300_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 6300,
+      "source": "6300_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "6300_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 6300,
+      "source": "6300_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "6300_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 6300,
+      "source": "6300_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "6300_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 6300,
+      "source": "6300_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "7575_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 7575,
+      "source": "7575_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "7575_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 7575,
+      "source": "7575_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "7575_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 7575,
+      "source": "7575_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "7575_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 7575,
+      "source": "7575_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 0,
+      "file": "8850_0.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 8850,
+      "source": "8850_0.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 10,
+      "file": "8850_10.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 8850,
+      "source": "8850_10.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 15,
+      "file": "8850_15.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 8850,
+      "source": "8850_15.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 20,
+      "file": "8850_20.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 8850,
+      "source": "8850_20.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    },
+    {
+      "aoa": 5,
+      "file": "8850_5.npy",
+      "n_steps": 868,
+      "old_starts": [
+        0,
+        414,
+        828
+      ],
+      "original_training_windows": 42,
+      "purged_training_windows": 27,
+      "reynolds": 8850,
+      "source": "8850_5.h5",
+      "starts": [
+        103,
+        207,
+        621
+      ]
+    }
+  ]
+}

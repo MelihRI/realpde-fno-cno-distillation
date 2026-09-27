@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "data_dir": "train_real",
+  "output": "artifacts/validation/re_fold0.npz",
+  "split": {
+    "mode": "re",
+    "fold": 0,
+    "n_folds": 5,
+    "seed": 2026,
+    "scope": "validation",
+    "validation_groups": [
+      20325,
+      3750,
+      21600,
+      24150
+    ]
+  },
+  "window": {
+    "t_in": 20,
+    "t_out": 20,
+    "subsample": 2,
+    "windows_per_file": 3
+  },
+  "counts": {
+    "all_trajectories": 82,
+    "train_trajectories": 64,
+    "validation_trajectories": 18,
+    "exported_trajectories": 18,
+    "exported_samples": 54
+  },
+  "train": [
+    {
+      "path": "train_real/10125_0.h5",
+      "reynolds": 10125,
+      "aoa": 0,
+      "condition": "10125_0"
+    },
+    {
+      "path": "train_real/10125_10.h5",
+      "reynolds": 10125,
+      "aoa": 10,
+      "condition": "10125_10"
+    },
+    {
+      "path": "train_real/10125_15.h5",
+      "reynolds": 10125,
+      "aoa": 15,
+      "condition": "10125_15"
+    },
+    {
+      "path": "train_real/10125_20.h5",
+      "reynolds": 10125,
+      "aoa": 20,
+      "condition": "10125_20"
+    },
+    {
+      "path": "train_real/10125_5.h5",
+      "reynolds": 10125,
+      "aoa": 5,
+      "condition": "10125_5"
+    },
+    {
+      "path": "train_real/11400_0.h5",
+      "reynolds": 11400,
+      "aoa": 0,
+      "condition": "11400_0"
+    },
+    {
+      "path": "train_real/11400_10.h5",
+      "reynolds": 11400,
+      "aoa": 10,
+      "condition": "11400_10"
+    },
+    {
+      "path": "train_real/11400_15.h5",
+      "reynolds": 11400,
+      "aoa": 15,
+      "condition": "11400_15"
+    },
+    {
+      "path": "train_real/11400_20.h5",
+      "reynolds": 11400,
+      "aoa": 20,
+      "condition": "11400_20"
+    },
+    {
+      "path": "train_real/11400_5.h5",
+      "reynolds": 11400,
+      "aoa": 5,
+      "condition": "11400_5"
+    },
+    {
+      "path": "train_real/12675_0.h5",
+      "reynolds": 12675,
+      "aoa": 0,
+      "condition": "12675_0"
+    },
+    {
+      "path": "train_real/12675_10.h5",
+      "reynolds": 12675,
+      "aoa": 10,
+      "condition": "12675_10"
+    },
+    {
+      "path": "train_real/12675_15.h5",
+      "reynolds": 12675,
+      "aoa": 15,
+      "condition": "12675_15"
+    },
+    {
+      "path": "train_real/12675_20.h5",
+      "reynolds": 12675,
+      "aoa": 20,
+      "condition": "12675_20"
+    },
+    {
+      "path": "train_real/12675_5.h5",
+      "reynolds": 12675,
+      "aoa": 5,
+      "condition": "12675_5"
+    },
+    {
+      "path": "train_real/13950_0.h5",
+      "reynolds": 13950,
+      "aoa": 0,
+      "condition": "13950_0"
+    },
+    {
+      "path": "train_real/13950_10.h5",
+      "reynolds": 13950,
+      "aoa": 10,
+      "condition": "13950_10"
+    },
+    {
+      "path": "train_real/13950_15.h5",
+      "reynolds": 13950,
+      "aoa": 15,
+      "condition": "13950_15"
+    },
+    {
+      "path": "train_real/13950_20.h5",
+      "reynolds": 13950,
+      "aoa": 20,
+      "condition": "13950_20"
+    },
+    {
+      "path": "train_real/13950_5.h5",
+      "reynolds": 13950,
+      "aoa": 5,
+      "condition": "13950_5"
+    },
+    {
+      "path": "train_real/16500_0.h5",
+      "reynolds": 16500,
+      "aoa": 0,
+      "condition": "16500_0"
+    },
+    {
+      "path": "train_real/16500_10.h5",
+      "reynolds": 16500,
+      "aoa": 10,
+      "condition": "16500_10"
+    },
+    {
+      "path": "train_real/16500_15.h5",
+      "reynolds": 16500,
+      "aoa": 15,
+      "condition": "16500_15"
+    },
+    {
+      "path": "train_real/16500_20.h5",
+      "reynolds": 16500,
+      "aoa": 20,
+      "condition": "16500_20"
+    },
+    {
+      "path": "train_real/16500_5.h5",
+      "reynolds": 16500,
+      "aoa": 5,
+      "condition": "16500_5"
+    },
+    {
+      "path": "train_real/17775_10.h5",
+      "reynolds": 17775,
+      "aoa": 10,
+      "condition": "17775_10"
+    },
+    {
+      "path": "train_real/17775_15.h5",
+      "reynolds": 17775,
+      "aoa": 15,
+      "condition": "17775_15"
+    },
+    {
+      "path": "train_real/17775_20.h5",
+      "reynolds": 17775,
+      "aoa": 20,
+      "condition": "17775_20"
+    },
+    {
+      "path": "train_real/17775_5.h5",
+      "reynolds": 17775,
+      "aoa": 5,
+      "condition": "17775_5"
+    },
+    {
+      "path": "train_real/19050_0.h5",
+      "reynolds": 19050,
+      "aoa": 0,
+      "condition": "19050_0"
+    },
+    {
+      "path": "train_real/19050_10.h5",
+      "reynolds": 19050,
+      "aoa": 10,
+      "condition": "19050_10"
+    },
+    {
+      "path": "train_real/19050_15.h5",
+      "reynolds": 19050,
+      "aoa": 15,
+      "condition": "19050_15"
+    },
+    {
+      "path": "train_real/19050_20.h5",
+      "reynolds": 19050,
+      "aoa": 20,
+      "condition": "19050_20"
+    },
+    {
+      "path": "train_real/19050_5.h5",
+      "reynolds": 19050,
+      "aoa": 5,
+      "condition": "19050_5"
+    },
+    {
+      "path": "train_real/22875_0.h5",
+      "reynolds": 22875,
+      "aoa": 0,
+      "condition": "22875_0"
+    },
+    {
+      "path": "train_real/22875_10.h5",
+      "reynolds": 22875,
+      "aoa": 10,
+      "condition": "22875_10"
+    },
+    {
+      "path": "train_real/22875_15.h5",
+      "reynolds": 22875,
+      "aoa": 15,
+      "condition": "22875_15"
+    },
+    {
+      "path": "train_real/25425_0.h5",
+      "reynolds": 25425,
+      "aoa": 0,
+      "condition": "25425_0"
+    },
+    {
+      "path": "train_real/25425_10.h5",
+      "reynolds": 25425,
+      "aoa": 10,
+      "condition": "25425_10"
+    },
+    {
+      "path": "train_real/25425_15.h5",
+      "reynolds": 25425,
+      "aoa": 15,
+      "condition": "25425_15"
+    },
+    {
+      "path": "train_real/25425_20.h5",
+      "reynolds": 25425,
+      "aoa": 20,
+      "condition": "25425_20"
+    },
+    {
+      "path": "train_real/26700_0.h5",
+      "reynolds": 26700,
+      "aoa": 0,
+      "condition": "26700_0"
+    },
+    {
+      "path": "train_real/26700_10.h5",
+      "reynolds": 26700,
+      "aoa": 10,
+      "condition": "26700_10"
+    },
+    {
+      "path": "train_real/26700_15.h5",
+      "reynolds": 26700,
+      "aoa": 15,
+      "condition": "26700_15"
+    },
+    {
+      "path": "train_real/5025_0.h5",
+      "reynolds": 5025,
+      "aoa": 0,
+      "condition": "5025_0"
+    },
+    {
+      "path": "train_real/5025_10.h5",
+      "reynolds": 5025,
+      "aoa": 10,
+      "condition": "5025_10"
+    },
+    {
+      "path": "train_real/5025_15.h5",
+      "reynolds": 5025,
+      "aoa": 15,
+      "condition": "5025_15"
+    },
+    {
+      "path": "train_real/5025_20.h5",
+      "reynolds": 5025,
+      "aoa": 20,
+      "condition": "5025_20"
+    },
+    {
+      "path": "train_real/5025_5.h5",
+      "reynolds": 5025,
+      "aoa": 5,
+      "condition": "5025_5"
+    },
+    {
+      "path": "train_real/6300_0.h5",
+      "reynolds": 6300,
+      "aoa": 0,
+      "condition": "6300_0"
+    },
+    {
+      "path": "train_real/6300_10.h5",
+      "reynolds": 6300,
+      "aoa": 10,
+      "condition": "6300_10"
+    },
+    {
+      "path": "train_real/6300_15.h5",
+      "reynolds": 6300,
+      "aoa": 15,
+      "condition": "6300_15"
+    },
+    {
+      "path": "train_real/6300_20.h5",
+      "reynolds": 6300,
+      "aoa": 20,
+      "condition": "6300_20"
+    },
+    {
+      "path": "train_real/6300_5.h5",
+      "reynolds": 6300,
+      "aoa": 5,
+      "condition": "6300_5"
+    },
+    {
+      "path": "train_real/7575_0.h5",
+      "reynolds": 7575,
+      "aoa": 0,
+      "condition": "7575_0"
+    },
+    {
+      "path": "train_real/7575_10.h5",
+      "reynolds": 7575,
+      "aoa": 10,
+      "condition": "7575_10"
+    },
+    {
+      "path": "train_real/7575_15.h5",
+      "reynolds": 7575,
+      "aoa": 15,
+      "condition": "7575_15"
+    },
+    {
+      "path": "train_real/7575_20.h5",
+      "reynolds": 7575,
+      "aoa": 20,
+      "condition": "7575_20"
+    },
+    {
+      "path": "train_real/7575_5.h5",
+      "reynolds": 7575,
+      "aoa": 5,
+      "condition": "7575_5"
+    },
+    {
+      "path": "train_real/8850_0.h5",
+      "reynolds": 8850,
+      "aoa": 0,
+      "condition": "8850_0"
+    },
+    {
+      "path": "train_real/8850_10.h5",
+      "reynolds": 8850,
+      "aoa": 10,
+      "condition": "8850_10"
+    },
+    {
+      "path": "train_real/8850_15.h5",
+      "reynolds": 8850,
+      "aoa": 15,
+      "condition": "8850_15"
+    },
+    {
+      "path": "train_real/8850_20.h5",
+      "reynolds": 8850,
+      "aoa": 20,
+      "condition": "8850_20"
+    },
+    {
+      "path": "train_real/8850_5.h5",
+      "reynolds": 8850,
+      "aoa": 5,
+      "condition": "8850_5"
+    }
+  ],
+  "validation": [
+    {
+      "path": "train_real/20325_0.h5",
+      "reynolds": 20325,
+      "aoa": 0,
+      "condition": "20325_0"
+    },
+    {
+      "path": "train_real/20325_10.h5",
+      "reynolds": 20325,
+      "aoa": 10,
+      "condition": "20325_10"
+    },
+    {
+      "path": "train_real/20325_15.h5",
+      "reynolds": 20325,
+      "aoa": 15,
+      "condition": "20325_15"
+    },
+    {
+      "path": "train_real/20325_20.h5",
+      "reynolds": 20325,
+      "aoa": 20,
+      "condition": "20325_20"
+    },
+    {
+      "path": "train_real/20325_5.h5",
+      "reynolds": 20325,
+      "aoa": 5,
+      "condition": "20325_5"
+    },
+    {
+      "path": "train_real/21600_0.h5",
+      "reynolds": 21600,
+      "aoa": 0,
+      "condition": "21600_0"
+    },
+    {
+      "path": "train_real/21600_10.h5",
+      "reynolds": 21600,
+      "aoa": 10,
+      "condition": "21600_10"
+    },
+    {
+      "path": "train_real/21600_15.h5",
+      "reynolds": 21600,
+      "aoa": 15,
+      "condition": "21600_15"
+    },
+    {
+      "path": "train_real/21600_20.h5",
+      "reynolds": 21600,
+      "aoa": 20,
+      "condition": "21600_20"
+    },
+    {
+      "path": "train_real/21600_5.h5",
+      "reynolds": 21600,
+      "aoa": 5,
+      "condition": "21600_5"
+    },
+    {
+      "path": "train_real/24150_0.h5",
+      "reynolds": 24150,
+      "aoa": 0,
+      "condition": "24150_0"
+    },
+    {
+      "path": "train_real/24150_10.h5",
+      "reynolds": 24150,
+      "aoa": 10,
+      "condition": "24150_10"
+    },
+    {
+      "path": "train_real/24150_15.h5",
+      "reynolds": 24150,
+      "aoa": 15,
+      "condition": "24150_15"
+    },
+    {
+      "path": "train_real/24150_20.h5",
+      "reynolds": 24150,
+      "aoa": 20,
+      "condition": "24150_20"
+    },
+    {
+      "path": "train_real/3750_0.h5",
+      "reynolds": 3750,
+      "aoa": 0,
+      "condition": "3750_0"
+    },
+    {
+      "path": "train_real/3750_10.h5",
+      "reynolds": 3750,
+      "aoa": 10,
+      "condition": "3750_10"
+    },
+    {
+      "path": "train_real/3750_20.h5",
+      "reynolds": 3750,
+      "aoa": 20,
+      "condition": "3750_20"
+    },
+    {
+      "path": "train_real/3750_5.h5",
+      "reynolds": 3750,
+      "aoa": 5,
+      "condition": "3750_5"
+    }
+  ]
+}
