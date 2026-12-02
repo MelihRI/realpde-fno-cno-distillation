@@ -68,4 +68,4 @@ The student imitated the teacher well on training data. The remaining gap was ge
 
 ---
 
-*I competed solo; everything in this post ran on a single laptop GPU, and I did the work together with Anthropic's Claude Code. Thanks to the AI4Science group at Westlake University for organizing the competition and releasing the data.*
+*I competed solo. The boosting and distillation ran on a single laptop GPU; the FNO fine-tune they start from used a rented RTX 4090. I did this part of the work together with Anthropic's Claude Code; the post-processing chain around the model was built earlier, with OpenAI's Codex. Thanks to the AI4Science group at Westlake University for organizing the competition and releasing the data.*

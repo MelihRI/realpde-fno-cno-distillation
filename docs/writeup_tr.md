@@ -4,7 +4,9 @@
 
 *Melih Yeşilyurt · Eylül 2026*
 
-Gemi inşaatı mühendisiyim. 29 Temmuz – 27 Eylül 2026 arasında NeurIPS 2026 RealPDE yarışmasının birinci parkuruna ("Simulation-to-Real Transfer Learning") tek başıma katıldım. Elimde bir dizüstü GPU (RTX 4060, 8 GB) vardı; son haftalarda kısa süreler için RunPod'dan saatlik bir RTX 4090 kiraladım. Kodlamada, deneyleri yürütmede ve analizlerde Anthropic'in Claude Code aracıyla birlikte çalıştım. Yazıda "biz" dediğimde bu ikiliyi kastediyorum.
+Gemi inşaatı mühendisiyim. 29 Temmuz – 27 Eylül 2026 arasında NeurIPS 2026 RealPDE yarışmasının birinci parkuruna ("Simulation-to-Real Transfer Learning") tek başıma katıldım. Elimde bir dizüstü GPU (RTX 4060, 8 GB) vardı; son haftalarda kısa süreler için RunPod'dan saatlik bir RTX 4090 kiraladım. Kodlamada, deneyleri yürütmede ve analizlerde iki yapay zekâ ajanıyla çalıştım: 30 Temmuz – 16 Eylül arasında OpenAI'nin Codex'i, 19 Eylül'den itibaren Anthropic'in Claude Code'u. Yazıda "biz" dediğimde, o dönemde kullandığım ajanla kendimi kastediyorum.
+
+Geri çıkarılan final formülü (bölüm 2), post-processing zinciri (bölüm 4), paketleme denetimleri ve iç içe çapraz doğrulama düzeni (bölüm 5) Codex döneminden. Metriğin ayrıştırılması (bölüm 2) ve bölüm 6–12'deki çalışmalar Claude Code döneminden. Bölüm 5'teki son blok ailesinin eğitimlerini Codex yürüttü, Claude Code tamamladı; spektral kazanç ailesi Claude Code dönemine ait. Veto kapısını Codex belirsizlik aralıkları için kurmuştu; onu nokta tahminine genişletip kusurlu hale getiren adım Claude Code'undu.
 
 Bu bir başarı hikâyesi değil, bir çalışma notu. Son resmi skorumuz 79.41 oldu ve ilk 10'a giremedik. Ama yol boyunca ölçtüğümüz şeylerin çoğu, bu tür bir yarışmaya giren herkesin işine yarayabilir: metrik aslında neyi ödüllendiriyor, yerel doğrulama gizli test setini ne kadar tahmin ediyor, hangi "iyileştirme" gerçekten iyileştirme.
 
@@ -139,7 +141,7 @@ Buradan çıkan kural: **mutlak eşik koyma.** Her eşiği önceden ölçülmü�
 | **1.0 (v18)** | **36.23** | **78.911** |
 | 1.4 | 35.84 | 78.842 |
 
-Eğri asimetrik: kapsamı kaybetmek pahalı, genişlik cezası ise yumuşak. Aynı ayar için yerel SPS tahminimiz 49.2'ydi, gizli sette 36.2 çıktı; aralıkları yerel SPS'e bakarak ayarlamak mümkün değildi. O gün bu ekseni kapattık. Aynı üç ölçümü bir ay sonra başka bir gözle okuyunca ekseni yeniden açtık (bölüm 9).
+Eğri asimetrik: kapsamı kaybetmek pahalı, genişlik cezası ise yumuşak. Aynı ayar için yerel SPS tahminimiz 49.2'ydi, gizli sette 36.2 çıktı; aralıkları yerel SPS'e bakarak ayarlamak mümkün değildi. O gün bu ekseni kapattık. Aynı üç ölçümü beş gün sonra başka bir gözle okuyunca ekseni yeniden açtık (bölüm 9).
 
 **Süre.** Post-processing, çalışma süresinin %25'ini tutuyordu. NumPy'deki bu kuyruğu GPU'ya taşıdık. İzole ölçümde 2.37 kat hızlıydı; gerçek akışa entegre edilince 1.275 kat **yavaş** çıktı. Bu ekseni de kapattık. Asıl sebebi, Time'ın neyi ölçtüğünü bilmememizdi (bölüm 9).
 

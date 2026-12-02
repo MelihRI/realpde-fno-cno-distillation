@@ -9,7 +9,12 @@ The largest single gain came from a model that was worse on its own. The organiz
 1. **retrained the CNO as a partner of the frozen FNO**, optimizing the blend rather than the CNO itself, which roughly doubled the blend's gain, and
 2. **distilled the blend into the FNO**, with the teacher computed on the fly and half of every batch built from mixup inputs (function matching).
 
-The shipped model has exactly the size and runtime of the original FNO. The write-up is in [`docs/fno_cno_distillation_en.md`](docs/fno_cno_distillation_en.md). A longer account of the whole project, in Turkish, is in [`docs/writeup_tr.md`](docs/writeup_tr.md).
+The shipped model has exactly the size and runtime of the original FNO.
+
+- **The journey**, from the first submission to the last: [`docs/JOURNEY.md`](docs/JOURNEY.md)
+- The distillation method: [`docs/fno_cno_distillation_en.md`](docs/fno_cno_distillation_en.md)
+- A longer technical account in Turkish: [`docs/writeup_tr.md`](docs/writeup_tr.md)
+- **The final model's weights:** `realpde_e16_fno_fp16.pth` on this repository's Releases page
 
 ## Official submissions
 
@@ -45,17 +50,17 @@ The shipped model has exactly the size and runtime of the original FNO. The writ
 
 ## Running the final model
 
-`submission/` holds the inference code and fitted parameters of E16. It needs the kit's `load_baseline.py`, `rpde_baselines/` and `_vendor/`, plus a packed FNO checkpoint:
+`submission/` holds the inference code and fitted parameters of E16. `submission.py` is byte-identical to the submitted file, so its long docstring still describes some constants of earlier versions; the values in the code are the final ones. To run it, you need the kit's `load_baseline.py`, `rpde_baselines/` and `_vendor/`, plus the final checkpoint `realpde_e16_fno_fp16.pth` from the Releases page (SHA-256 `3a9a107b8a59d0dd692c5def916612c0f44dfa4ffd54903c9be4b310eb71b3f6`):
 
 ```bash
-python scripts/assemble_submission.py --tree submission --checkpoint path/to/model_fp16.pth
+python scripts/assemble_submission.py --tree submission --checkpoint path/to/realpde_e16_fno_fp16.pth
 python validation/evaluate_submission.py --dataset artifacts/validation/dense_compliant81_v1/diag.npz \
     --submission-dir submission --kit-dir realpde_t1_starting_kit_v9/realpde_t1_starting_kit_v9 \
     --output-dir runs/eval_diag
 python validation/package_submission.py --source-dir submission --output submission.zip
 ```
 
-Trained weights are not stored in git (the FNO is 201 MB in fp16). [`docs/REPRODUCE.md`](docs/REPRODUCE.md) gives the full command sequence to train them.
+The weights are a release asset because the file (201 MB) is too large for git. [`docs/REPRODUCE.md`](docs/REPRODUCE.md) gives the full command sequence to train them from the organizers' checkpoints.
 
 ## Repository layout
 
@@ -77,8 +82,10 @@ The main entry points:
 
 ## Acknowledgments
 
-Thanks to the AI4Science group at Westlake University for organizing the competition and releasing the data and baselines. I did this work together with Anthropic's Claude Code.
+Thanks to the AI4Science group at Westlake University for organizing the competition and releasing the data and baselines. I worked with two AI coding agents. OpenAI's Codex (30 July - 16 September) built the post-processing chain, the validation and packaging checks and the recovered score formula. Anthropic's Claude Code (from 19 September) did the metric analysis, the fine-tuning and the distillation.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The competition data, the starting kit and the organizers' baseline checkpoints are not part of this repository and remain under their own terms.
+- **Code:** MIT, see [LICENSE](LICENSE). `submission/submission.py` contains portions of the organizers' example submission, which remain under their terms.
+- **Weights and fitted parameter files (`submission/*.npz`):** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). They are fine-tuned from, or fitted to, the competition's baseline checkpoints and data, which the AI4Science group at Westlake University publishes under that license ([release](https://huggingface.co/datasets/AI4Science-WestlakeU/RealPDE-Competition-Data)).
+- The competition data, the starting kit and the organizers' checkpoints are not part of this repository and remain under their own terms.
